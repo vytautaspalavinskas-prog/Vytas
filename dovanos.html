@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dovanų kuponai | Nomeda Marčėnaitė</title>
+<link rel="stylesheet" href="style.css">
+
+<style>
+.gift-intro {
+    text-align: center;
+    max-width: 800px;
+    margin: 60px auto 40px;
+    padding: 0 20px;
+}
+.gift-intro h1 {
+    font-size: clamp(32px, 5vw, 52px);
+    font-weight: 400;
+}
+.gift-intro p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+.gift-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto 60px;
+    padding: 0 24px;
+}
+.gift-card {
+    text-align: center;
+}
+.gift-card img {
+    display: block;
+    width: 100%;
+    height: auto;
+    filter: none !important;
+    transition: transform 0.3s ease;
+}
+.gift-card img:hover {
+    transform: scale(1.02);
+}
+.gift-card h2 {
+    font-size: 28px;
+    margin: 20px 0 10px;
+}
+.gift-button {
+    display: inline-block;
+    background: #222;
+    color: #fff !important;
+    padding: 14px 28px;
+    margin-top: 12px;
+    text-decoration: none;
+    transition: background 0.3s;
+}
+.gift-button:hover {
+    background: #8c2525;
+}
+.gift-bottom {
+    text-align: center;
+    margin: 40px auto 60px;
+    padding: 0 20px;
+}
+@media (max-width: 700px) {
+    .gift-grid {
+        grid-template-columns: 1fr;
+        max-width: 480px;
+        gap: 40px;
+    }
+    .gift-intro {
+        margin-top: 30px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<a href="index.html">nomeda marčėnaitė</a>
+<nav aria-label="Pagrindinis meniu">
+<a href="index.html">Pradžia</a>
+<a href="kuryba.html">Kūryba</a>
+<a href="parodos.html">Parodos</a>
+<a href="edukacijos.html">Edukacijos</a>
+<a href="renginiai.html">Renginiai</a>
+<a href="apie.html">Apie</a>
+<a href="kontaktai.html">Kontaktai</a>
+<a href="dovanos.html" aria-current="page">Dovanos</a>
+</nav>
+</header>
+
+<main>
+
+<div class="gift-intro">
+<div class="eyebrow">Kalėdinės dovanos</div>
+<h1>Dovana vasarai žiemą</h1>
+<p>
+Padovanokite ne daiktą, o patirtį.
+Kūrybą, atradimus, bendrystę ir laiką sau.
+</p>
+<p>
+Pasirinkite dovanų kuponą edukacijoms,
+kūrybinėms dirbtuvėms ir Molinėjimo programoms
+su Nomeda Marčėnaite.
+</p>
+</div>
+
+<div class="gift-grid">
+
+<article class="gift-card">
+<img src="media/220.jpg"
+alt="Dovanų kuponas – 220 eurų">
+<h2>220 €</h2>
+<a class="gift-button"
+href="kontaktai.html?tema=Kuponas%20220%20EUR">
+Užsisakyti kuponą
+</a>
+</article>
+
+<article class="gift-card">
+<img src="media/320.jpg"
+alt="Dovanų kuponas – 320 eurų">
+<h2>320 €</h2>
+<a class="gift-button"
+href="kontaktai.html?tema=Kuponas%20320%20EUR">
+Užsisakyti kuponą
+</a>
+</article>
+
+<article class="gift-card">
+<img src="media/390.jpg"
+alt="Dovanų kuponas – 390 eurų">
+<h2>390 €</h2>
+<a class="gift-button"
+href="kontaktai.html?tema=Kuponas%20390%20EUR">
+Užsisakyti kuponą
+</a>
+</article>
+
+</div>
+
+<div class="gift-bottom">
+<p>
+Dovana vasarai žiemą, ir po Naujųjų
+vėl bus ko laukti ir apie ką svajoti.
+</p>
+<a href="edukacijos.html">Daugiau apie edukacijas →</a>
+</div>
+
+</main>
+
+<footer>
+© Nomeda Marčėnaitė ·
+<a href="kontaktai.html">Kontaktai</a>
+</footer>
+
+</body>
+</html>
